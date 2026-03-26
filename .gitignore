@@ -1,0 +1,18 @@
+# Python
+ripel_backend/venv/
+ripel_backend/__pycache__/
+ripel_backend/*.db
+ripel_backend/.env
+dump.rdb
+tunnel.log
+url.txt
+
+# Flutter
+ripel_app/.dart_tool/
+ripel_app/build/
+ripel_app/windows/flutter/ephemeral/
+ripel_app/linux/flutter/ephemeral/
+ripel_app/macos/Flutter/ephemeral/
+ripel_app/.pub-cache/
+ripel_app/.pub/
+ripel_app/*.log
